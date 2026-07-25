@@ -1,0 +1,35 @@
+Constructor : The Class name and The Method name are same it is called as Constructor.
+> generally Constructor Should be public
+> Don't use any return type to a Constructor.
+> Whenever we create object to a class a Constructor invoke automatically.
+> We no need to call a Constructor.
+> if you try to call it returns error.
+> Types of Constructor: 
+  1.default  2.Parameterized  3.Copy Constructor 4.private 5.Constructor Chaining.
+
+
+-------------------------------------------------------------------------------
+Constructor Chaining
+
+> if a Constructor calls another COnstructor that is Constructor Chaining.
+> THis Method is used to call Constructor
+> Have to use this method within the Constructor
+> Till java Version 19 This method should as a First Statement of a Constructor.
+> Java 25 introduces Flexible Constructor Bodies. Can use this method anywhere within Constructor.
+
+-----------------------------------------------------------------------------------------------------
+
+
+Access Specifiers:
+it controls the visibility of Variables and method of a class.
+ 
+TYPES: private,public,protected,default
+
+
+
+TCS NQT Question: 
+
+problem Statement
+
+Consider the Following Series:
+1,2,1,3,2,5,3,7,5,11,8,13,13,17....

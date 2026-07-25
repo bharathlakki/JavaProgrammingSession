@@ -1,0 +1,25 @@
+String is a predefined class.
+java.lang pacakge
+
+java.lang.String(Version 1.0)-Immutable (Can't Change in Existing String)
+java.lang.StringBuilder(Version 1.5)-Mutable
+java.lang.StringBuffer
+---------------------------------------------------------------------------------
+All The above Three classes are final Class.
+All The Classes has toString() method to get info(available Method, interface, class, type, static Function,constants, instance Variable)
+> javap java.lang.String
+> javap java.lang.StringBuffer
+---------------------------------------------------------------------------------------------------------
+Constructor: if a class name and method name are same  is called Constructor
+
+There is two types of Constructor:
+1.Default
+2.Paramterized Constructor
+------------------------------------------------------------------------------------
+There are 9 Constructors in As per Upadted java version 167
+-------------------------------------------------------------------------------------
+There are only 4 constructors in the StringBuffer.
+Trim is ueses to remove Space before and after a sentence it allows only one space in between words.
+TOUppercase - TO convert all in Capital Letters
+To LowerCase - To Convert all in Lower Case
+CharAt()-it is used to check the single Character

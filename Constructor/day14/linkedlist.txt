@@ -1,0 +1,126 @@
+Linked List  (Array Has FIxed size but List have no Fixed Size)
+
+> Chain of Nodes or STructure.
+> A Node Contain data and reference of next element.
+> We need Constructor in Node.
+> type: 1.Single; 2.Double; 3.Circular
+----------------------------------------------------------------------------
+Array vs List
+------------------------------------------------
+> Array has Fixed Size.
+> List is Dynamic
+> In array can store only same data types.
+> In list can Store Different datatype.
+> Array has Limited Predefined Operation
+> List Has More Predefined Methods.
+
+=======================================================================
+
+Linked List Advantages
+> Dynamic in Size
+> No Wastage as Capacity and size is always equal.
+> Easy insertion and deletion as 1 link manuipulation is requiared.
+> Efficient Memory allocation.
+
+Linked List DisAdvantages
+
+> If head Node is lost, the linked list is lost
+> No Random access is possible
+======================================================================
+
+Terms of Single Linked List
+
+............................................
+Node nnode=new Node(data);        - Create new node with data
+head = nnode;                     - Set the new node as head(i.e - first node)
+cur.next=nnode;                   - Link cur node to the new node
+cur = head;                       - Start from the first node
+nnode.next = head;                - Point new node to head (circular List)
+cur = cur.next;                   - Move to next node
+head = cur.next;                  - Updated head to node after cur node
+prev.next=cur.next;               - Skip current node by linking prev node(Delete Node)
+
+================================================================================================
+
+class Node{
+int roolno;
+String name;
+Node next;
+public Node(int rollno, String name){
+this.rollno = name;
+this.next=null;
+}
+}
+class LinkedList1{
+    public tatic void main(String[] args){
+        Node head;
+        Node insertBegin(int rollno,String name,Node head){
+            Node nnode=new Node(rollno,name);
+            if(head==null)
+            return node;
+            Node cur = head;
+            while(cur.next!=null){
+                cur=cur.next;
+            }
+            cur.next=nnode;
+            return head;
+        }
+        void display(Node head){
+            if(head==null){
+                System.out.print("No records");
+                return;
+            }
+            System.out.println("Roll No:"+head.rollno+"-Name:"+head.name);
+            head=head.next;
+        }
+        public static void main(String[] args){
+            LinkedList1 lst = new LinkedList1();
+            Scanner sc = new Scanner(System.in);
+            do{
+                System.out.println("\t\t\t------Menu-------");
+                System.out.println("1. Insert in beginning");
+                System.out.println("2. Insert at the end");
+                System.out.println("3. Insert in the position");
+                System.out.println("4. Display");
+                System.out.println("5. Delete");
+                System.out.println("6. Length");
+                System.out.println("7. Reverse");
+                System.out.println("8. Sum of elements");
+                System.out.println("9. Search");
+                System.out.println("10 Min and Max");
+                System.out.println("11. Sort");
+                System.out.println("12. Exit");
+
+                System.out.println("Choose Option:");
+                String n = sc.nextInt();
+                switch(n){
+                    case "1":
+                    System.out.print("Enter Rollno and Name:");
+                    lst.head=lst.insertBegin(sc.nextInt(),sc.next(),lst.head);
+                    break;
+                    case "2":
+                    System.out.print("Enter Rollno and Name:");
+                    lst.head=lst.insertEnd(sc.nextInt(),sc.next(),lst.head);
+                    System.out.println("Record inserted at the end");
+                    break;
+
+                }
+                System.out.print("Do You want to continue(Y/N)");
+            }while(sc.next().equalsIgnoreCase("Y"));
+        }
+    }
+}
+----------------------------------------------------------------------------
+Operations of Single LinkedList 
+1.insert at the beginning
+2.insert at the end
+3.insert at the position
+4.Display
+5.Reverse
+6.Search
+7.Min/Max
+8.Sort
+9.Delete
+10.Length
+11.sum
+-----------------------------------------------------------------------------
